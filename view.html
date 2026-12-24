@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-NZ">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offer checklist</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f4f6f8; color: #172838; font: 16px/1.55 system-ui, sans-serif }
+  main { margin: 6vh auto; width: min(90%, 760px); border-top: 5px solid var(--accent) }
+  header { margin: 24px 0; color: var(--accent); font-weight: 650 }
+  h1 { font-size: clamp(1.9rem,5vw,3rem); line-height: 1.1; letter-spacing: -.04em; margin: 0 }
+  p { max-width: 64ch }
+  section { background: white; padding: clamp(16px,4vw,32px); border-radius: 12px; margin-top: 28px }
+  form { display: flex; flex-wrap: wrap; align-items: end; gap: 16px }
+  label { display: block; font-size: .93rem; font-weight: 550 }
+  select, input { accent-color: var(--accent); font: inherit }
+  select { display: block; max-width: 100%; margin-top: 6px; color: inherit; padding: 8px; border: 1px solid #a7b4bf; border-radius: 5px; background: white }
+  output { display: block; margin-top: 24px; border-top: 1px solid #d7e0e7; padding-top: 16px; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--accent); font-weight: 600 }
+  footer { margin-top: 18px; font-size: .85rem; color: #516373 }
+</style>
+<main style="--accent: #54439a">
+<header>property-offer-scoring &nbsp; / &nbsp; Eager-Tech</header>
+<h1>Offer checklist</h1>
+<p>Explore how a property offer summary handles repeated evidence and outstanding conditions.</p>
+<section>
+<form id="controls">
+<label><input type="checkbox" name="condition" checked> Outstanding condition</label>
+</form>
+<output id="result" aria-live="polite"></output>
+</section>
+<footer>Portfolio edition · Synthetic data · Runs locally</footer>
+</main>
+<script type="module">
+/* MODEL */
+const form = document.querySelector('#controls')
+const result = document.querySelector('#result')
+for (const [type, label] of Object.entries(BADGE_LABELS)) {
+  const item = document.createElement('label')
+  const box = document.createElement('input')
+  box.type = 'checkbox'
+  box.name = 'badge'
+  box.value = type
+  item.append(box, ' ' + label + ' (+' + BADGE_POINTS[type] + ')')
+  form.append(item)
+}
+function render() {
+  const data = new FormData(form)
+  const badges = data.getAll('badge').map(type => ({ type }))
+  const conditions = data.has('condition') ? ['pending'] : []
+  result.textContent = computeCredibilityScore(badges, conditions) + ' / 100 points\n' +
+    (conditions.length ? 'Condition outstanding' : 'No outstanding conditions (+10)')
+}
+form.addEventListener('change', render)
+render()
+</script>
+</html>

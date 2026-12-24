@@ -1,0 +1,12 @@
+{
+  "name": "property-offer-scoring",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test model.test.mjs",
+    "build": "node build.mjs"
+  }
+}
