@@ -6,6 +6,12 @@ Explore how a property offer summary handles repeated evidence and outstanding c
 
 Save the linked file as `index.html` and open it in a browser. Alternatively, download the repository ZIP and open `index.html`. Everything runs locally using synthetic examples.
 
+## Application source
+
+[appendBid.ts](src/appendBid.ts) · [bidTimers.ts](src/bidTimers.ts) · [types.ts](src/types.ts)
+
+These client-side auction utilities come from the original application with local type imports. A delayed bid uses the latest visible high bid. Closing an auction cancels pending timers. A production server must validate bid amounts, ordering and closing time.
+
 ## What to try
 
 Select all four evidence items, then clear the outstanding condition. The total changes from 90 to 100. The tests also simulate duplicate evidence arriving from two sources.

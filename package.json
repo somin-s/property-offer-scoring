@@ -6,7 +6,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "test": "node --test model.test.mjs",
+    "test": "node --test model.test.mjs auction.test.mjs",
     "build": "node build.mjs"
   }
 }
