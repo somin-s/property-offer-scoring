@@ -1,0 +1,47 @@
+name: Whitetail CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      WHITETAIL_STAGING_BUILD: '1'
+      NEXT_PUBLIC_MAPBOX_TOKEN: ${{ github.event_name == 'pull_request' && 'pk.whitetail_pr.fixture' || vars.NEXT_PUBLIC_MAPBOX_TOKEN }}
+    steps:
+      - name: Require a new CI run
+        if: github.run_attempt != '1'
+        run: exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: '10.33.0'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+      - run: pnpm install --frozen-lockfile --config.node-linker=hoisted
+      - run: pnpm exec tsc --noEmit
+      - run: pnpm exec eslint . --max-warnings 0
+      - run: pnpm test
+      - run: python -B .github/test_gate.py
+      - run: pnpm exec next build --webpack
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          architecture: x86
+      - run: python .github/package_site.py pack
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.run_attempt == '1'
+        with:
+          name: sample-staging
+          path: ${{ runner.temp }}/site.zip
+          if-no-files-found: error
+          retention-days: 14

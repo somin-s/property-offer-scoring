@@ -1,0 +1,41 @@
+name: Whitetail Windows ZIP QA
+on:
+  workflow_dispatch:
+    inputs:
+      ci:
+        description: CI run ID
+        required: true
+        type: string
+      digest:
+        description: site.zip SHA-256
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  packaged:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    env:
+      CI_RUN: ${{ inputs.ci }}
+      ZIP_SHA: ${{ inputs.digest }}
+      NEXT_PUBLIC_MAPBOX_TOKEN: ${{ vars.NEXT_PUBLIC_MAPBOX_TOKEN }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          architecture: x86
+      - run: python -I .github/gate.py qa
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python .github/package_site.py smoke
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ env.QA_MARKER }}
+          path: ${{ runner.temp }}/evidence.txt
+          if-no-files-found: error
+          retention-days: 14

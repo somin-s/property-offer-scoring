@@ -1,0 +1,66 @@
+[
+  {
+    "id": "a01",
+    "name": "Demo Agent 1",
+    "photo": "/placeholder.svg",
+    "agency": "Sample Agency 1",
+    "phone": "0000 000 000",
+    "email": "demo@example.invalid",
+    "bio": "Sample agent for the property search demonstration.",
+    "suburbs": [
+      "surry-hills",
+      "chatswood"
+    ]
+  },
+  {
+    "id": "a02",
+    "name": "Demo Agent 2",
+    "photo": "/placeholder.svg",
+    "agency": "Sample Agency 2",
+    "phone": "0000 000 000",
+    "email": "demo@example.invalid",
+    "bio": "Sample agent for the property search demonstration.",
+    "suburbs": [
+      "surry-hills",
+      "parramatta",
+      "chatswood"
+    ]
+  },
+  {
+    "id": "a03",
+    "name": "Demo Agent 3",
+    "photo": "/placeholder.svg",
+    "agency": "Sample Agency 3",
+    "phone": "0000 000 000",
+    "email": "demo@example.invalid",
+    "bio": "Sample agent for the property search demonstration.",
+    "suburbs": [
+      "marrickville"
+    ]
+  },
+  {
+    "id": "a04",
+    "name": "Demo Agent 4",
+    "photo": "/placeholder.svg",
+    "agency": "Sample Agency 4",
+    "phone": "0000 000 000",
+    "email": "demo@example.invalid",
+    "bio": "Sample agent for the property search demonstration.",
+    "suburbs": [
+      "parramatta",
+      "marrickville"
+    ]
+  },
+  {
+    "id": "a05",
+    "name": "Demo Agent 5",
+    "photo": "/placeholder.svg",
+    "agency": "Sample Agency 5",
+    "phone": "0000 000 000",
+    "email": "demo@example.invalid",
+    "bio": "Sample agent for the property search demonstration.",
+    "suburbs": [
+      "bondi"
+    ]
+  }
+]

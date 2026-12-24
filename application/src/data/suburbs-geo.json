@@ -1,0 +1,232 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "surry-hills",
+        "layer": "school-catchment",
+        "schoolName": "Bourke Street Public School",
+        "schoolType": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.2075, -33.8830],
+          [151.2170, -33.8830],
+          [151.2185, -33.8895],
+          [151.2095, -33.8910],
+          [151.2075, -33.8830]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "surry-hills",
+        "layer": "flood-zone",
+        "risk": "low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.2088, -33.8870],
+          [151.2115, -33.8875],
+          [151.2118, -33.8892],
+          [151.2090, -33.8890],
+          [151.2088, -33.8870]
+        ]]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "marrickville",
+        "layer": "school-catchment",
+        "schoolName": "Marrickville Public School",
+        "schoolType": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.1495, -33.9065],
+          [151.1620, -33.9060],
+          [151.1640, -33.9125],
+          [151.1510, -33.9140],
+          [151.1495, -33.9065]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "marrickville",
+        "layer": "school-catchment",
+        "schoolName": "Marrickville West Public School",
+        "schoolType": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.1420, -33.9100],
+          [151.1510, -33.9105],
+          [151.1525, -33.9175],
+          [151.1425, -33.9180],
+          [151.1420, -33.9100]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "marrickville",
+        "layer": "flood-zone",
+        "risk": "medium"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.1535, -33.9130],
+          [151.1605, -33.9140],
+          [151.1615, -33.9165],
+          [151.1540, -33.9160],
+          [151.1535, -33.9130]
+        ]]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "bondi",
+        "layer": "school-catchment",
+        "schoolName": "Bondi Beach Public School",
+        "schoolType": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.2680, -33.8870],
+          [151.2790, -33.8870],
+          [151.2800, -33.8950],
+          [151.2690, -33.8955],
+          [151.2680, -33.8870]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "bondi",
+        "layer": "flood-zone",
+        "risk": "low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.2745, -33.8920],
+          [151.2775, -33.8920],
+          [151.2780, -33.8940],
+          [151.2750, -33.8940],
+          [151.2745, -33.8920]
+        ]]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "parramatta",
+        "layer": "school-catchment",
+        "schoolName": "Parramatta Public School",
+        "schoolType": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [150.9960, -33.8115],
+          [151.0075, -33.8115],
+          [151.0090, -33.8195],
+          [150.9970, -33.8200],
+          [150.9960, -33.8115]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "parramatta",
+        "layer": "flood-zone",
+        "risk": "medium"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [150.9985, -33.8145],
+          [151.0045, -33.8150],
+          [151.0055, -33.8180],
+          [150.9990, -33.8175],
+          [150.9985, -33.8145]
+        ]]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "chatswood",
+        "layer": "school-catchment",
+        "schoolName": "Chatswood Public School",
+        "schoolType": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.1780, -33.7940],
+          [151.1890, -33.7945],
+          [151.1900, -33.8010],
+          [151.1790, -33.8015],
+          [151.1780, -33.7940]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "chatswood",
+        "layer": "school-catchment",
+        "schoolName": "Willoughby Girls High School",
+        "schoolType": "secondary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.1855, -33.7985],
+          [151.1950, -33.7990],
+          [151.1955, -33.8055],
+          [151.1860, -33.8055],
+          [151.1855, -33.7985]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "suburb": "chatswood",
+        "layer": "flood-zone",
+        "risk": "low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [151.1815, -33.7975],
+          [151.1835, -33.7975],
+          [151.1840, -33.7990],
+          [151.1820, -33.7990],
+          [151.1815, -33.7975]
+        ]]
+      }
+    }
+  ]
+}

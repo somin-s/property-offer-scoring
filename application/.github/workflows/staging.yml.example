@@ -1,0 +1,94 @@
+name: Whitetail manual staging
+on:
+  workflow_dispatch:
+    inputs:
+      ci:
+        description: Main CI run ID
+        required: true
+        type: string
+      digest:
+        description: site.zip SHA-256
+        required: true
+        type: string
+      qa:
+        description: Repository issue comment ID containing QA sign-off and evidence
+        required: true
+        type: string
+      expiry:
+        description: UTC Unix seconds within 60 minutes
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: read
+  issues: read
+  pull-requests: read
+concurrency:
+  group: example-qa
+  cancel-in-progress: false
+env:
+  CI_RUN: ${{ inputs.ci }}
+  ZIP_SHA: ${{ inputs.digest }}
+  QA_ID: ${{ inputs.qa }}
+  EXPIRY: ${{ inputs.expiry }}
+  SUB: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+  TENANT: ${{ vars.AZURE_TENANT_ID }}
+  CLIENT: ${{ vars.AZURE_CLIENT_ID }}
+  AUDIENCE: ${{ vars.ENTRA_APP_ID }}
+  DEMO_GROUP: ${{ vars.DEMO_GROUP_ID }}
+  SCM_IP: ${{ vars.STAGING_RUNNER_IP }}
+  DEMO_IP: ${{ vars.STAGING_DEMO_IP }}
+  QA_LOGIN: ${{ vars.QA_LOGIN }}
+  REVIEWER: ${{ vars.STAGING_REVIEWER }}
+jobs:
+  record:
+    if: github.repository == 'example-org/example-repository' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -I .github/gate.py outside
+      - run: python3 -I .github/gate.py record
+        env:
+          GH_TOKEN: ${{ github.token }}
+  stage:
+    needs: record
+    if: github.run_attempt == '1'
+    runs-on: [self-hosted, linux, x64, sample-staging]
+    timeout-minutes: 25
+    environment: sample-staging
+    permissions:
+      actions: read
+      contents: read
+      issues: read
+      pull-requests: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -I .github/gate.py verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APPROVED_RELEASE: ${{ secrets.APPROVED_RELEASE }}
+      - uses: Azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
+        with:
+          client-id: ${{ env.CLIENT }}
+          tenant-id: ${{ env.TENANT }}
+          subscription-id: ${{ env.SUB }}
+      - run: python3 -I .github/gate.py deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APPROVED_RELEASE: ${{ secrets.APPROVED_RELEASE }}
+  external-check:
+    needs: stage
+    if: always() && needs.stage.result != 'skipped'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -I .github/gate.py outside

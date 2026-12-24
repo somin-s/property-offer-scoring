@@ -1,0 +1,12 @@
+{
+  "name": "Whitetail UI Builder",
+  "id": "whitetail-ui-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma", "dev"],
+  "documentAccess": "dynamic-page",
+  "ui": "ui.html",
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}

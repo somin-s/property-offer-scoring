@@ -1,0 +1,492 @@
+[
+  {
+    "id": "l001",
+    "slug": "sample-home-1",
+    "address": {
+      "street": "1 Example Lane",
+      "suburb": "Surry Hills",
+      "state": "NSW",
+      "postcode": "2010"
+    },
+    "price": 1650000,
+    "priceDisplay": "$1,650,000",
+    "propertyType": "terrace",
+    "beds": 3,
+    "baths": 2,
+    "parking": 0,
+    "landSize": 112,
+    "description": "Example 3-bedroom terrace in surry-hills. This listing is for demonstration only.",
+    "features": [
+      "courtyard",
+      "renovated kitchen",
+      "polished floorboards",
+      "north-facing",
+      "close to transport"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a01",
+    "suburb": "surry-hills",
+    "listedDate": "2026-04-05"
+  },
+  {
+    "id": "l002",
+    "slug": "sample-home-2",
+    "address": {
+      "street": "2 Example Lane",
+      "suburb": "Surry Hills",
+      "state": "NSW",
+      "postcode": "2010"
+    },
+    "price": 895000,
+    "priceDisplay": "$895,000",
+    "propertyType": "apartment",
+    "beds": 1,
+    "baths": 1,
+    "parking": 1,
+    "description": "Example 1-bedroom apartment in surry-hills. This listing is for demonstration only.",
+    "features": [
+      "stone kitchen",
+      "built-in wardrobes",
+      "secure parking",
+      "boutique block"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a01",
+    "suburb": "surry-hills",
+    "listedDate": "2026-04-10"
+  },
+  {
+    "id": "l003",
+    "slug": "sample-home-3",
+    "address": {
+      "street": "3 Example Lane",
+      "suburb": "Surry Hills",
+      "state": "NSW",
+      "postcode": "2010"
+    },
+    "price": 2250000,
+    "priceDisplay": "$2,250,000",
+    "propertyType": "terrace",
+    "beds": 4,
+    "baths": 3,
+    "parking": 1,
+    "landSize": 165,
+    "description": "Example 4-bedroom terrace in surry-hills. This listing is for demonstration only.",
+    "features": [
+      "rooftop terrace",
+      "city views",
+      "garage",
+      "freestanding",
+      "entertaining deck"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a02",
+    "suburb": "surry-hills",
+    "listedDate": "2026-04-01"
+  },
+  {
+    "id": "l004",
+    "slug": "sample-home-4",
+    "address": {
+      "street": "4 Example Lane",
+      "suburb": "Marrickville",
+      "state": "NSW",
+      "postcode": "2204"
+    },
+    "price": 1485000,
+    "priceDisplay": "$1,485,000",
+    "propertyType": "house",
+    "beds": 3,
+    "baths": 2,
+    "parking": 2,
+    "landSize": 418,
+    "description": "Example 3-bedroom house in marrickville. This listing is for demonstration only.",
+    "features": [
+      "federation period",
+      "rear extension",
+      "landscaped backyard",
+      "double parking"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a03",
+    "suburb": "marrickville",
+    "listedDate": "2026-04-03"
+  },
+  {
+    "id": "l005",
+    "slug": "sample-home-5",
+    "address": {
+      "street": "5 Example Lane",
+      "suburb": "Marrickville",
+      "state": "NSW",
+      "postcode": "2204"
+    },
+    "price": 1125000,
+    "priceDisplay": "$1,125,000",
+    "propertyType": "townhouse",
+    "beds": 3,
+    "baths": 2,
+    "parking": 1,
+    "description": "Example 3-bedroom townhouse in marrickville. This listing is for demonstration only.",
+    "features": [
+      "courtyard",
+      "balcony",
+      "low strata",
+      "boutique complex"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a03",
+    "suburb": "marrickville",
+    "listedDate": "2026-04-08"
+  },
+  {
+    "id": "l006",
+    "slug": "sample-home-6",
+    "address": {
+      "street": "6 Example Lane",
+      "suburb": "Marrickville",
+      "state": "NSW",
+      "postcode": "2204"
+    },
+    "price": 1695000,
+    "priceDisplay": "$1,695,000",
+    "propertyType": "house",
+    "beds": 4,
+    "baths": 2,
+    "parking": 2,
+    "landSize": 485,
+    "description": "Example 4-bedroom house in marrickville. This listing is for demonstration only.",
+    "features": [
+      "north-facing garden",
+      "study nook",
+      "renovated",
+      "school catchment"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a04",
+    "suburb": "marrickville",
+    "listedDate": "2026-03-29"
+  },
+  {
+    "id": "l007",
+    "slug": "sample-home-7",
+    "address": {
+      "street": "7 Example Lane",
+      "suburb": "Bondi Beach",
+      "state": "NSW",
+      "postcode": "2026"
+    },
+    "price": 2850000,
+    "priceDisplay": "$2,850,000",
+    "propertyType": "apartment",
+    "beds": 2,
+    "baths": 2,
+    "parking": 1,
+    "description": "Example 2-bedroom apartment in bondi. This listing is for demonstration only.",
+    "features": [
+      "ocean views",
+      "beachfront",
+      "floor-to-ceiling glass",
+      "balcony",
+      "secure parking"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a05",
+    "suburb": "bondi",
+    "listedDate": "2026-04-02"
+  },
+  {
+    "id": "l008",
+    "slug": "sample-home-8",
+    "address": {
+      "street": "8 Example Lane",
+      "suburb": "Bondi",
+      "state": "NSW",
+      "postcode": "2026"
+    },
+    "price": 3950000,
+    "priceDisplay": "$3,950,000",
+    "propertyType": "house",
+    "beds": 4,
+    "baths": 3,
+    "parking": 2,
+    "landSize": 335,
+    "description": "Example 4-bedroom house in bondi. This listing is for demonstration only.",
+    "features": [
+      "pool",
+      "ocean glimpses",
+      "architect-designed",
+      "walk-in robe",
+      "entertainer"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a05",
+    "suburb": "bondi",
+    "listedDate": "2026-03-25"
+  },
+  {
+    "id": "l009",
+    "slug": "sample-home-9",
+    "address": {
+      "street": "9 Example Lane",
+      "suburb": "Bondi",
+      "state": "NSW",
+      "postcode": "2026"
+    },
+    "price": 1950000,
+    "priceDisplay": "$1,950,000",
+    "propertyType": "apartment",
+    "beds": 2,
+    "baths": 2,
+    "parking": 1,
+    "description": "Example 2-bedroom apartment in bondi. This listing is for demonstration only.",
+    "features": [
+      "stone kitchen",
+      "oversized bedrooms",
+      "modern bathrooms",
+      "walk to beach"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a05",
+    "suburb": "bondi",
+    "listedDate": "2026-04-09"
+  },
+  {
+    "id": "l010",
+    "slug": "sample-home-10",
+    "address": {
+      "street": "10 Example Lane",
+      "suburb": "Parramatta",
+      "state": "NSW",
+      "postcode": "2150"
+    },
+    "price": 725000,
+    "priceDisplay": "$725,000",
+    "propertyType": "apartment",
+    "beds": 2,
+    "baths": 2,
+    "parking": 1,
+    "description": "Example 2-bedroom apartment in parramatta. This listing is for demonstration only.",
+    "features": [
+      "brand new",
+      "ducted air",
+      "gas cooking",
+      "balcony",
+      "district views"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a04",
+    "suburb": "parramatta",
+    "listedDate": "2026-04-12"
+  },
+  {
+    "id": "l011",
+    "slug": "sample-home-11",
+    "address": {
+      "street": "11 Example Lane",
+      "suburb": "Parramatta",
+      "state": "NSW",
+      "postcode": "2150"
+    },
+    "price": 1150000,
+    "priceDisplay": "$1,150,000",
+    "propertyType": "townhouse",
+    "beds": 3,
+    "baths": 2,
+    "parking": 2,
+    "description": "Example 3-bedroom townhouse in parramatta. This listing is for demonstration only.",
+    "features": [
+      "double garage",
+      "three levels",
+      "private courtyard",
+      "master ensuite"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a04",
+    "suburb": "parramatta",
+    "listedDate": "2026-04-06"
+  },
+  {
+    "id": "l012",
+    "slug": "sample-home-12",
+    "address": {
+      "street": "12 Example Lane",
+      "suburb": "Parramatta",
+      "state": "NSW",
+      "postcode": "2150"
+    },
+    "price": 1385000,
+    "priceDisplay": "$1,385,000",
+    "propertyType": "house",
+    "beds": 4,
+    "baths": 2,
+    "parking": 2,
+    "landSize": 525,
+    "description": "Example 4-bedroom house in parramatta. This listing is for demonstration only.",
+    "features": [
+      "development potential",
+      "large block",
+      "renovated",
+      "growth corridor"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a02",
+    "suburb": "parramatta",
+    "listedDate": "2026-04-04"
+  },
+  {
+    "id": "l013",
+    "slug": "sample-home-13",
+    "address": {
+      "street": "13 Example Lane",
+      "suburb": "Chatswood",
+      "state": "NSW",
+      "postcode": "2067"
+    },
+    "price": 2650000,
+    "priceDisplay": "$2,650,000",
+    "propertyType": "house",
+    "beds": 4,
+    "baths": 3,
+    "parking": 2,
+    "landSize": 595,
+    "description": "Example 4-bedroom house in chatswood. This listing is for demonstration only.",
+    "features": [
+      "pool",
+      "school catchment",
+      "north-facing",
+      "walk to station",
+      "two living areas"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a02",
+    "suburb": "chatswood",
+    "listedDate": "2026-04-07"
+  },
+  {
+    "id": "l014",
+    "slug": "sample-home-14",
+    "address": {
+      "street": "14 Example Lane",
+      "suburb": "Chatswood",
+      "state": "NSW",
+      "postcode": "2067"
+    },
+    "price": 1250000,
+    "priceDisplay": "$1,250,000",
+    "propertyType": "apartment",
+    "beds": 2,
+    "baths": 2,
+    "parking": 1,
+    "description": "Example 2-bedroom apartment in chatswood. This listing is for demonstration only.",
+    "features": [
+      "district views",
+      "high floor",
+      "walk-in robe",
+      "wraparound balcony"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a01",
+    "suburb": "chatswood",
+    "listedDate": "2026-04-11"
+  },
+  {
+    "id": "l015",
+    "slug": "sample-home-15",
+    "address": {
+      "street": "15 Example Lane",
+      "suburb": "Chatswood",
+      "state": "NSW",
+      "postcode": "2067"
+    },
+    "price": 3400000,
+    "priceDisplay": "$3,400,000",
+    "propertyType": "house",
+    "beds": 5,
+    "baths": 4,
+    "parking": 2,
+    "landSize": 720,
+    "description": "Example 5-bedroom house in chatswood. This listing is for demonstration only.",
+    "features": [
+      "heated pool",
+      "butler's pantry",
+      "home office",
+      "dual school catchment",
+      "executive"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "agentId": "a02",
+    "suburb": "chatswood",
+    "listedDate": "2026-03-28"
+  }
+]

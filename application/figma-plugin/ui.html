@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+      color: #101521;
+      background: #fdfdfd;
+    }
+    body { padding: 14px; }
+    h3 { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+    p.sub { margin: 0 0 14px; color: #6b7385; font-size: 12px; line-height: 1.45; }
+    .row { display: flex; gap: 8px; margin-bottom: 12px; }
+    button {
+      background: #2f62e0;
+      color: white;
+      border: 0;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background .15s ease;
+    }
+    button:hover { background: #264fb4; }
+    button:disabled { background: #9fb0d8; cursor: default; }
+    button.secondary {
+      background: transparent;
+      color: #101521;
+      border: 1px solid #dfe2e9;
+    }
+    button.secondary:hover { background: #f2f3f7; }
+    #log {
+      padding: 10px;
+      background: #f6f8fa;
+      border: 1px solid #dfe2e9;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      line-height: 1.55;
+      color: #48505f;
+      min-height: 110px;
+      max-height: 160px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .status-done { color: #1f883d; font-weight: 600; }
+    .status-error { color: #cf222e; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h3>Whitetail UI Builder</h3>
+  <p class="sub">Builds flat mockups of all 5 Whitetail screens (Home, Search, Property, Suburb, Loan Calc) + Co-pilot panel on the "Live Capture" page, with design tokens published as Variables. Hand-off target for the designer. Safe to re-run — previous output is cleared.</p>
+  <div class="row">
+    <button id="run">Run capture</button>
+    <button id="close" class="secondary" type="button">Close</button>
+  </div>
+  <div id="log">Ready.</div>
+
+  <script>
+    const runBtn = document.getElementById('run')
+    const closeBtn = document.getElementById('close')
+    const logEl = document.getElementById('log')
+
+    function append(text, cls) {
+      const line = document.createElement('div')
+      if (cls) line.className = cls
+      line.textContent = text
+      logEl.appendChild(line)
+      logEl.scrollTop = logEl.scrollHeight
+    }
+
+    runBtn.addEventListener('click', () => {
+      runBtn.disabled = true
+      logEl.textContent = ''
+      append('Starting...')
+      parent.postMessage({ pluginMessage: { type: 'build' } }, '*')
+    })
+
+    closeBtn.addEventListener('click', () => {
+      parent.postMessage({ pluginMessage: { type: 'close' } }, '*')
+    })
+
+    window.addEventListener('message', (e) => {
+      const msg = e.data && e.data.pluginMessage
+      if (!msg) return
+      if (msg.type === 'log') {
+        append('- ' + msg.text)
+      } else if (msg.type === 'done') {
+        append('Done.', 'status-done')
+        runBtn.disabled = false
+      } else if (msg.type === 'error') {
+        append('Error: ' + msg.text, 'status-error')
+        runBtn.disabled = false
+      }
+    })
+  </script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+[
+  {
+    "slug": "surry-hills",
+    "name": "Surry Hills",
+    "postcode": "2010",
+    "region": "Inner City",
+    "stats": {
+      "medianPrice": 1625000,
+      "medianRent": 950,
+      "grossYield": 3,
+      "liveabilityScore": 88,
+      "growthTrajectory": [
+        {
+          "year": 2021,
+          "medianPrice": 1320000
+        },
+        {
+          "year": 2022,
+          "medianPrice": 1395000
+        },
+        {
+          "year": 2023,
+          "medianPrice": 1445000
+        },
+        {
+          "year": 2024,
+          "medianPrice": 1520000
+        },
+        {
+          "year": 2025,
+          "medianPrice": 1580000
+        },
+        {
+          "year": 2026,
+          "medianPrice": 1625000
+        }
+      ]
+    },
+    "schools": [
+      {
+        "name": "Bourke Street Public School",
+        "type": "primary",
+        "rating": 8,
+        "coordinates": [
+          151.2133,
+          -33.8871
+        ]
+      },
+      {
+        "name": "Crown Street Public School",
+        "type": "primary",
+        "rating": 7,
+        "coordinates": [
+          151.2112,
+          -33.8855
+        ]
+      },
+      {
+        "name": "Sydney Boys High School",
+        "type": "secondary",
+        "rating": 10,
+        "coordinates": [
+          151.217,
+          -33.8955
+        ]
+      }
+    ],
+    "floodRisk": {
+      "level": "low",
+      "zones": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
+    "liveability": {
+      "transport": 95,
+      "dining": 98,
+      "parks": 72,
+      "safety": 82
+    },
+    "coordinates": [
+      151.2108,
+      -33.8845
+    ],
+    "heroImage": "/placeholder.svg"
+  },
+  {
+    "slug": "marrickville",
+    "name": "Marrickville",
+    "postcode": "2204",
+    "region": "Inner West",
+    "stats": {
+      "medianPrice": 1415000,
+      "medianRent": 780,
+      "grossYield": 3.8,
+      "liveabilityScore": 82,
+      "growthTrajectory": [
+        {
+          "year": 2021,
+          "medianPrice": 1125000
+        },
+        {
+          "year": 2022,
+          "medianPrice": 1210000
+        },
+        {
+          "year": 2023,
+          "medianPrice": 1285000
+        },
+        {
+          "year": 2024,
+          "medianPrice": 1340000
+        },
+        {
+          "year": 2025,
+          "medianPrice": 1380000
+        },
+        {
+          "year": 2026,
+          "medianPrice": 1415000
+        }
+      ]
+    },
+    "schools": [
+      {
+        "name": "Marrickville Public School",
+        "type": "primary",
+        "rating": 8,
+        "coordinates": [
+          151.158,
+          -33.9095
+        ]
+      },
+      {
+        "name": "Marrickville West Public School",
+        "type": "primary",
+        "rating": 7,
+        "coordinates": [
+          151.1478,
+          -33.9145
+        ]
+      },
+      {
+        "name": "Marrickville High School",
+        "type": "secondary",
+        "rating": 7,
+        "coordinates": [
+          151.1612,
+          -33.9068
+        ]
+      }
+    ],
+    "floodRisk": {
+      "level": "medium",
+      "zones": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
+    "liveability": {
+      "transport": 84,
+      "dining": 92,
+      "parks": 78,
+      "safety": 79
+    },
+    "coordinates": [
+      151.1555,
+      -33.91
+    ],
+    "heroImage": "/placeholder.svg"
+  },
+  {
+    "slug": "bondi",
+    "name": "Bondi",
+    "postcode": "2026",
+    "region": "Eastern Suburbs",
+    "stats": {
+      "medianPrice": 2850000,
+      "medianRent": 1350,
+      "grossYield": 2.5,
+      "liveabilityScore": 85,
+      "growthTrajectory": [
+        {
+          "year": 2021,
+          "medianPrice": 2250000
+        },
+        {
+          "year": 2022,
+          "medianPrice": 2410000
+        },
+        {
+          "year": 2023,
+          "medianPrice": 2560000
+        },
+        {
+          "year": 2024,
+          "medianPrice": 2690000
+        },
+        {
+          "year": 2025,
+          "medianPrice": 2780000
+        },
+        {
+          "year": 2026,
+          "medianPrice": 2850000
+        }
+      ]
+    },
+    "schools": [
+      {
+        "name": "Bondi Public School",
+        "type": "primary",
+        "rating": 8,
+        "coordinates": [
+          151.2645,
+          -33.8905
+        ]
+      },
+      {
+        "name": "Bondi Beach Public School",
+        "type": "primary",
+        "rating": 9,
+        "coordinates": [
+          151.274,
+          -33.8912
+        ]
+      },
+      {
+        "name": "Rose Bay Secondary College",
+        "type": "secondary",
+        "rating": 7,
+        "coordinates": [
+          151.2683,
+          -33.8775
+        ]
+      }
+    ],
+    "floodRisk": {
+      "level": "low",
+      "zones": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
+    "liveability": {
+      "transport": 72,
+      "dining": 94,
+      "parks": 90,
+      "safety": 85
+    },
+    "coordinates": [
+      151.274,
+      -33.89
+    ],
+    "heroImage": "/placeholder.svg"
+  },
+  {
+    "slug": "parramatta",
+    "name": "Parramatta",
+    "postcode": "2150",
+    "region": "Western Sydney",
+    "stats": {
+      "medianPrice": 945000,
+      "medianRent": 660,
+      "grossYield": 4.5,
+      "liveabilityScore": 75,
+      "growthTrajectory": [
+        {
+          "year": 2021,
+          "medianPrice": 720000
+        },
+        {
+          "year": 2022,
+          "medianPrice": 775000
+        },
+        {
+          "year": 2023,
+          "medianPrice": 825000
+        },
+        {
+          "year": 2024,
+          "medianPrice": 875000
+        },
+        {
+          "year": 2025,
+          "medianPrice": 910000
+        },
+        {
+          "year": 2026,
+          "medianPrice": 945000
+        }
+      ]
+    },
+    "schools": [
+      {
+        "name": "Parramatta Public School",
+        "type": "primary",
+        "rating": 7,
+        "coordinates": [
+          151.002,
+          -33.8148
+        ]
+      },
+      {
+        "name": "Parramatta East Public School",
+        "type": "primary",
+        "rating": 7,
+        "coordinates": [
+          151.0125,
+          -33.8195
+        ]
+      },
+      {
+        "name": "Parramatta High School",
+        "type": "secondary",
+        "rating": 7,
+        "coordinates": [
+          150.9975,
+          -33.8082
+        ]
+      }
+    ],
+    "floodRisk": {
+      "level": "medium",
+      "zones": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
+    "liveability": {
+      "transport": 88,
+      "dining": 82,
+      "parks": 76,
+      "safety": 74
+    },
+    "coordinates": [
+      151.0027,
+      -33.815
+    ],
+    "heroImage": "/placeholder.svg"
+  },
+  {
+    "slug": "chatswood",
+    "name": "Chatswood",
+    "postcode": "2067",
+    "region": "North Shore",
+    "stats": {
+      "medianPrice": 2225000,
+      "medianRent": 950,
+      "grossYield": 3.2,
+      "liveabilityScore": 87,
+      "growthTrajectory": [
+        {
+          "year": 2021,
+          "medianPrice": 1780000
+        },
+        {
+          "year": 2022,
+          "medianPrice": 1895000
+        },
+        {
+          "year": 2023,
+          "medianPrice": 1995000
+        },
+        {
+          "year": 2024,
+          "medianPrice": 2095000
+        },
+        {
+          "year": 2025,
+          "medianPrice": 2165000
+        },
+        {
+          "year": 2026,
+          "medianPrice": 2225000
+        }
+      ]
+    },
+    "schools": [
+      {
+        "name": "Chatswood Public School",
+        "type": "primary",
+        "rating": 10,
+        "coordinates": [
+          151.183,
+          -33.7982
+        ]
+      },
+      {
+        "name": "Mowbray Public School",
+        "type": "primary",
+        "rating": 9,
+        "coordinates": [
+          151.1712,
+          -33.7928
+        ]
+      },
+      {
+        "name": "Willoughby Girls High School",
+        "type": "secondary",
+        "rating": 10,
+        "coordinates": [
+          151.1905,
+          -33.8015
+        ]
+      }
+    ],
+    "floodRisk": {
+      "level": "low",
+      "zones": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
+    "liveability": {
+      "transport": 92,
+      "dining": 88,
+      "parks": 82,
+      "safety": 91
+    },
+    "coordinates": [
+      151.183,
+      -33.797
+    ],
+    "heroImage": "/placeholder.svg"
+  }
+]
